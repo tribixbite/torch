@@ -1,3 +1,8 @@
+---
+name: data-pipeline
+description: "Use for torch flashlight database work: pipeline-data/db/torch.sqlite, building the frontend JSON, and other pipeline scripts."
+---
+
 # Torch Data Pipeline Operations
 
 Common pipeline operations for the torch flashlight database.

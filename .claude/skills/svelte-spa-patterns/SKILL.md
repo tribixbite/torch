@@ -1,3 +1,8 @@
+---
+name: svelte-spa-patterns
+description: "Use when working on the torch SvelteKit SPA frontend: Svelte 5 runes, Tailwind v4, the Web Worker filter and the app architecture."
+---
+
 # Torch SvelteKit SPA Patterns
 
 ## Stack

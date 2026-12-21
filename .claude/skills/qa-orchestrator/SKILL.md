@@ -1,3 +1,8 @@
+---
+name: qa-orchestrator
+description: "Use when the user says /qa or asks for a quality assessment of the torch app (data quality, UI, performance); resumes from output/qa-state.md."
+---
+
 # QA Orchestrator — `/qa`
 
 Invoked via `/qa`. Runs a comprehensive quality assessment of the torch app.
